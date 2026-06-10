@@ -106,3 +106,8 @@ def logout_page():
     logout_user()
     flash("You have been logged out!", category='info')
     return redirect(url_for("home_page"))
+
+@app.route('/create-db')
+def create_db():
+    db.create_all()
+    return "Database Created!"
