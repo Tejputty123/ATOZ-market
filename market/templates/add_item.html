@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Add Item
+{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+
+    <form method="POST">
+        {{ form.hidden_tag() }}
+
+        <h2>Add New Item</h2>
+
+        <br>
+
+        {{ form.name.label() }}
+        {{ form.name(class="form-control") }}
+
+        <br>
+
+        {{ form.price.label() }}
+        {{ form.price(class="form-control") }}
+
+        <br>
+
+        {{ form.barcode.label() }}
+        {{ form.barcode(class="form-control") }}
+
+        <br>
+
+        {{ form.description.label() }}
+        {{ form.description(class="form-control", rows="4") }}
+        
+        <br>
+
+        {{ form.submit(class="btn btn-primary") }}
+
+    </form>
+
+</div>
+{% endblock %}
