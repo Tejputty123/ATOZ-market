@@ -1,5 +1,7 @@
-from market import app
+from market import app, db
 
-#Checks if the run.py file has executed directly and not imported
+with app.app_context():
+    db.create_all()
+
 if __name__ == '__main__':
     app.run(debug=True)
